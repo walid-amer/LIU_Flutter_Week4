@@ -1,0 +1,32 @@
+ 
+1- git init    (This creates a hidden .git folder → your project becomes a Git repository.)
+2- .gitignore then add this text and save:
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/.gradle/
+android/app/*.iml
+**/local.properties
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# macOS
+macos/Pods/
+
+# Other
+.DS_Store
+*.log
+*.env
+3- 
